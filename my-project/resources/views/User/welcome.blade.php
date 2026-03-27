@@ -37,6 +37,7 @@
                     <a href="#tours" class="text-slate-700 hover:text-slate-900">Tours</a>
                     <a href="#destinations" class="text-slate-700 hover:text-slate-900">Điểm đến</a>
                     <a href="#contact" class="text-slate-700 hover:text-slate-900">Liên hệ</a>
+                    <a href="/register" class="text-slate-700 hover:text-slate-900 font-medium">Đăng ký</a>
                 </nav>
 
                 <!-- Mobile menu placeholder -->
